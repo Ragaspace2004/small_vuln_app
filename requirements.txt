@@ -1,0 +1,2 @@
+mongoose==6.9
+smtplib==2.7.9
